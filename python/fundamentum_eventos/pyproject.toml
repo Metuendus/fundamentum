@@ -6,7 +6,7 @@ requires-python = ">=3.11,<3.13"
 dependencies = ["pydantic>=2.9"]
 
 [project.optional-dependencies]
-firestore = ["google-cloud-firestore>=2.19"]
+firestore = ["google-cloud-firestore>=2.34.3"]
 
 [build-system]
 requires = ["hatchling"]
